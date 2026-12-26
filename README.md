@@ -23,6 +23,7 @@ Starting a stream with zero viewers is hard: you go quiet, your energy drops, an
 - 👀 **It watches.** It looks at your screen every few seconds, so it reacts to a death screen, a win, a menu or a website, and knows when you're *not* gaming.
 - 💬 **It talks like real chat.** Short messages, slang, emotes, different personalities. Every stream brings brand-new viewer names, and chat doesn't repeat itself.
 - 🎥 **It shows up in OBS.** A see-through browser-source overlay, always labelled **PRACTICE CHAT**.
+- 🔄 **It updates itself.** The app tells you about a new version, downloads it and asks before it installs.
 - 🔒 **It's private.** Speech-to-text and the chat AI run on your computer. Your voice and screen are never uploaded, and there are no AI fees.
 
 <div align="center"><img src="docs/overlay.png" width="560" alt="The see-through practice chat overlay on top of a game"></div>
@@ -47,7 +48,7 @@ These warnings appear because the app is new, not because anything is wrong. All
 
 1. Download and install Chaty Live, then open it.
 2. Let it download the speech engine and the chat brain (one time, about 3.5 GB; both run only on your computer).
-3. In OBS, add a **Browser** source and paste the link from **Copy OBS URL**.
+3. In OBS, add a **Browser** source and paste the link from **Add to OBS › Copy OBS URL**.
 4. Turn chat **ON** and start talking. Your 7-day free trial starts right away, with no card needed.
 
 Full guide: [chaty-live.whop.site/setup.html](https://chaty-live.whop.site/setup.html)
