@@ -62,6 +62,13 @@ Full guide: [chaty-live.whop.site/setup.html](https://chaty-live.whop.site/setup
 - Windows 10 or 11 (a graphics card with 6 GB+ memory makes chat react fastest), **or** a Mac with an Apple chip (M1 or newer, macOS 12+)
 - A microphone and about 4 GB of free space
 
+## Free tools and guides
+
+- [Free practice chat for OBS](https://chaty-live.whop.site/fake-twitch-chat.html): random sample chat in your browser, nothing to install
+- [100 things to talk about on stream](https://chaty-live.whop.site/things-to-talk-about-on-stream.html)
+- [How to stream with no viewers](https://chaty-live.whop.site/how-to-stream-with-no-viewers.html)
+- [How to talk on stream: a 7-day plan](https://chaty-live.whop.site/how-to-talk-on-stream.html)
+
 ## What it never does
 
 - Never posts to Twitch, YouTube, Kick, TikTok or any other platform
